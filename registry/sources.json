@@ -263,6 +263,11 @@
           "commit": "5b259df3876ca925bb82aa1a455005eecc91405b",
           "version": "2.1.1",
           "sha256": "4e01170e35acb3acc6ca500d9d8a3a0897abdfe986d459cd18af8f7f6f64f755"
+        },
+        {
+          "commit": "cffe6891c70499174e5671c11bccf766f9f780eb",
+          "version": "2.2.1",
+          "sha256": "234b09a50c3b29ecc086fb3a1469480ead00b8f259043e7ff2395422039c6d5d"
         }
       ]
     }
